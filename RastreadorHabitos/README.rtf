@@ -1,0 +1,53 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 # Rastreador de H\'e1bitos #\
+\
+Descripci\'f3n General\
+Este proyecto es una aplicaci\'f3n nativa para **iOS** desarrollada en Swift y SwiftUI. Su prop\'f3sito es gestionar rutinas diarias, permitiendo al usuario crear h\'e1bitos personalizados, definir m\'faltiples actividades por h\'e1bito y llevar un registro visual de su cumplimiento (\'e9xito/fallo) durante 30 d\'edas.\
+\
+El proyecto implementa el patr\'f3n de arquitectura MVVM (Model-View-ViewModel), separando la l\'f3gica de negocio de la interfaz gr\'e1fica, y utiliza **Persistencia de Datos** local para guardar el progreso entre sesiones.\
+\
+#  Funcionalidades Principales #\
+\
+* Gesti\'f3n de Horarios:** Creaci\'f3n de tarjetas personalizadas con t\'edtulo.\
+* Formularios Din\'e1micos:** Interfaz que permite agregar actividades secuencialmente (hasta 8 items).\
+* Seguimiento Visual (Grid):** Cuadr\'edcula interactiva de 30 d\'edas donde el usuario marca el estado:\
+    * \uc0\u55357 \u57314  Verde: Cumplido.\
+    * \uc0\u55357 \u56628  Rojo: Fallido.\
+    * \uc0\u9898 \u65039  Gris: Pendiente/Vac\'edo.\
+\
+* Gesti\'f3n de Datos (CRUD):\
+    * Create:  Crear nuevos h\'e1bitos.\
+    * Read:  Visualizar lista y detalles.\
+    * Delete:  Capacidad de eliminar h\'e1bitos directamente desde la tarjeta principal mediante un bot\'f3n flotante.\
+\
+| Persistencia |\
+Uso de `UserDefaults` y `Codable` para almacenamiento local autom\'e1tico.\
+\
+| Tecnolog\'edas y Herramientas |\
+* Lenguaje:** Swift 5+\
+* Framework UI:** SwiftUI\
+* Gesti\'f3n de Estado:** Combine (`@Published`, `ObservableObject`).\
+* Arquitectura:** MVVM.\
+\
+| Configuraci\'f3n del Proyecto |\
+\
+Este proyecto no requiere dependencias externas (CocoaPods/SPM) ni configuraci\'f3n de backend.\
+\
+| Variables de Entorno y Llaves |\
+\
+**No requiere** variables de entorno (.env).\
+**No requiere** API Keys.\
+* El almacenamiento es local en el dispositivo del usuario (`UserDefaults`), por lo que no se exponen datos sensibles.\
+\
+C\'f3mo se ejecuta?\
+\
+1.  Clonar este repositorio.\
+2.  Abrir el archivo `.xcodeproj` en Xcode (versi\'f3n 14 o superior recomendada).\
+3.  Seleccionar un simulador de iPhone.\
+4.  Presionar `Cmd + R` para compilar.}
